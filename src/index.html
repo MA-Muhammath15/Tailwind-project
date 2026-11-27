@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Educom</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <header>
+      <!-- Navbar -->
+    <nav
+      class="flex items-center justify-between px-[8%] py-5 sticky top-0 bg-white z-50"
+    >
+      <div class="text-xl font-bold text-cyan-500">
+        Edu<span class="text-yellow-500">com</span>
+      </div>
+
+      <div class="hidden md:flex gap-8 text-sm text-gray-600">
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Teacher</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button
+          class="hidden md:block bg-blue-500 text-white text-xs px-5 py-2 rounded-full"
+        >
+          Sign Up
+        </button>
+        <button onclick="openMenu()" class="md:hidden text-2xl">☰</button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobileMenu"class="hidden md:hidden bg-white px-[8%] py-4 flex flex-col gap-4 text-sm text-gray-600 shadow-lg">
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">Teacher</a>
+      <a href="#">Contact</a>
+      <button
+        class="bg-blue-500 text-white text-xs px-5 py-2 rounded-full w-fit"
+      >
+        Sign Up
+      </button>
+    </div>
+
+    <script>
+      function openMenu() {
+        var menu = document.getElementById("mobileMenu");
+        menu.classList.toggle("hidden");
+      }
+    </script>
+
+    </header>
+    <main class="px-[8%] py-10">
+      <!-- Hero -->
+      <section>
+        <div
+          class="flex flex-col md:flex-row lg:flex-row items-center justify-between gap-8"
+        >
+          <div class="w-full md:w-[50%]">
+            <!-- <div class="text-yellow-500 text-2xl">✦</div> -->
+
+            <h1
+              class="text-4xl md:text-5xl font-bold leading-tight text-gray-900"
+            >
+              A New Way of
+              <br />
+              <span>Digital Literacy</span>
+            </h1>
+
+            <p class="text-gray-500 text-sm leading-6 mt-5">
+              A solution for easy and flexible online learning, you can study
+              anytime through this platform.
+            </p>
+
+            <div class="flex items-center gap-3 mt-5">
+              <button
+                class="bg-blue-500 text-white text-sm px-6 py-3 rounded-full"
+              >
+                Get Started
+              </button>
+
+              <button
+                class="p-3 rounded-full text-sm bg-yellow-400 text-white transition"
+              >
+                <i class="fa-solid fa-play"></i>
+              </button>
+            </div>
+
+            <div class="flex flex-wrap gap-5 mt-6 text-sm text-gray-600">
+              <span>
+                <i class="fa-solid fa-user-graduate mr-2 text-blue-600"></i>
+                Experienced mentor
+              </span>
+
+              <span>
+                <i class="fa-solid fa-video mr-2 text-blue-600"></i>
+                Quality videos
+              </span>
+
+              <span>
+                <i class="fa-solid fa-tag mr-2 text-blue-600"></i>
+                Affordable prices
+              </span>
+            </div>
+          </div>
+
+          <div class="w-full md:w-[50%] flex justify-center">
+            <img
+              src="assets/png1.avif"
+              alt="Student"
+              class="w-full rounded-xl"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Logos -->
+      <section class="bg-white shadow-md rounded-lg py-6 px-5 mt-5">
+        <div
+          class="flex flex-wrap items-center justify-around gap-6 text-gray-400 text-xl font-semibold"
+        >
+          <span>Udemy</span>
+          <span>coursera</span>
+          <span>facebook</span>
+          <span>Google</span>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section>
+        <h2 class="text-center text-3xl font-bold text-gray-900 mt-10 mb-7">
+          How is work
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div
+            class="rounded-lg bg-yellow-100 p-5 grid place-items-center gap-2"
+          >
+            <div class="text-white bg-blue-500 rounded-full p-2 text-lg">
+              <i class="fa-solid fa-clipboard-list"></i>
+            </div>
+
+            <h3 class="text-lg font-bold">Set Your Plan</h3>
+
+            <p class="text-gray-600 text-center">
+              We choose your appropriate plan for your learning journey.
+            </p>
+          </div>
+
+          <div
+            class="rounded-lg bg-orange-100 p-5 grid place-items-center gap-2"
+          >
+            <div class="text-white bg-orange-500 rounded-full p-2 text-lg">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <h3 class="text-lg font-bold">Find Your Course</h3>
+
+            <p class="text-gray-600 text-center">
+              We choose your appropriate course according to your learning goal.
+            </p>
+          </div>
+
+          <div
+            class="rounded-lg bg-purple-100 p-5 grid place-items-center gap-2"
+          >
+            <div class="text-white bg-purple-500 rounded-full p-2 text-lg">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+
+            <h3 class="text-lg font-bold">Book Your Seat</h3>
+
+            <p class="text-gray-600 text-center">
+              Book your selected course and start your learning journey.
+            </p>
+          </div>
+
+          <div class="rounded-lg bg-pink-100 p-5 grid place-items-center gap-2">
+            <div class="text-white bg-pink-500 rounded-full p-2 text-lg">
+              <i class="fa-solid fa-award"></i>
+            </div>
+
+            <h3 class="text-lg font-bold">Get Certificate</h3>
+
+            <p class="text-gray-600 text-center">
+              Get your certificate after completing the course.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Access Section -->
+      <section
+        class="mt-10 flex flex-col md:flex-row lg:flex-row items-center justify-between gap-8"
+      >
+        <div class="w-full md:w-[50%] flex justify-center">
+          <img
+            src="assets/png2.avif"
+            alt="Learning"
+            class="w-full rounded-xl"
+          />
+        </div>
+
+        <div class="access-content">
+          <h2
+            class="text-4xl md:text-4xl font-bold leading-tight text-gray-900"
+          >
+            Access to everything
+            <br />
+            for everyone
+          </h2>
+
+          <p class="text-gray-600">
+            Easy access to digital learning resources that help you learn and
+            improve your skills.
+          </p>
+
+          <div class="grid grid-cols-2 gap-2 mt-5 text-gray-600 text-sm">
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-blue-700"></i>
+              World-class
+            </span>
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-blue-700"></i>
+              Flexible
+            </span>
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-blue-700"></i>
+              Affordable
+            </span>
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-circle-check text-blue-700"></i>
+              Job-relevant
+            </span>
+          </div>
+
+          <button
+            class="bg-blue-500 text-white text-sm px-6 py-3 rounded-full mt-5"
+          >
+            Get Started
+          </button>
+        </div>
+      </section>
+
+      <!-- Courses -->
+      <section class="courses">
+        <div class="mt-10">
+          <h2 class="text-4xl font-bold leading-tight text-gray-900">
+            Our Latest Courses
+          </h2>
+          <div class="flex justify-between gap-8">
+            <p class="text-gray-600 mt-2">
+              Choose from 500+ online video courses with new additions published
+              every week.
+            </p>
+            <button
+              class="bg-blue-500 text-white text-sm rounded-full px-6 py-3"
+            >
+              View More
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-5">
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <img
+              src="assets/png3.avif"
+              alt="UI UX"
+              class="h-48 w-full object-cover"
+            />
+
+            <div class="p-2">
+              <small class="text-gray-500 text-xl font-bold"
+                >UI/UX Course</small
+              >
+
+              <h3 class="text-lg font-bold mt-3">
+                Figma training from beginner to pro course.
+              </h3>
+
+              <div class="text-gray-600 text-sm mt-2 flex gap-5">
+                <span>20 hours</span>
+                <span>12 lessons</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <img
+              src="assets/png4.avif"
+              alt="Python"
+              class="h-48 w-full object-cover"
+            />
+
+            <div class="p-2">
+              <small class="text-gray-500 text-xl font-bold"
+                >Python Course</small
+              >
+
+              <h3 class="text-lg font-bold mt-3">
+                Python coding teaching from beginner to pro.
+              </h3>
+
+              <div class="text-gray-600 text-sm mt-2 flex gap-5">
+                <span>20 hours</span>
+                <span>12 lessons</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <img
+              src="assets/png5.avif"
+              alt="Digital Marketing"
+              class="h-48 w-full object-cover"
+            />
+
+            <div class="p-2">
+              <small class="text-gray-500 text-xl font-bold"
+                >Marketing Course</small
+              >
+
+              <h3 class="text-lg font-bold mt-3">
+                Digital marketing course beginner to pro.
+              </h3>
+
+              <div class="text-gray-600 text-sm mt-2 flex gap-5">
+                <span>20 hours</span>
+                <span>12 lessons</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="mt-10 bg-white">
+        <!-- Heading + Arrow -->
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="text-4xl font-bold">
+            What our Client <br />
+            are Saying
+          </h2>
+          <div class="flex gap-2">
+            <button onclick="prevSlide()" class="w-10 h-10 rounded-xl text-xl">
+              ‹
+            </button>
+            <button
+              onclick="nextSlide()"
+              class="w-10 h-10 rounded-xl bg-blue-500 text-white text-xl"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+
+        <div class="overflow-hidden">
+          <div id="slider" class="flex gap-4 transition-transform duration-500">
+
+            <!-- 1st Review -->
+            <div class="min-w-full md:min-w-[50%] p-2">
+              <div class="bg-gray-50 p-5 rounded-2xl">
+                <div class="flex justify-between">
+                  <div class="flex gap-3 items-center">
+                    <div
+                      class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-2xl"
+                    >
+                      👨🏻
+                    </div>
+                    <div>
+                      <h4 class="font-bold">Alex Gonchonov</h4>
+                      <small>Los Angeles, CA</small>
+                    </div>
+                  </div>
+                  <i
+                    class="fa-solid fa-quote-right text-orange-400 text-4xl"
+                  ></i>
+                </div>
+                <p class="mt-3 text-sm text-gray-600">
+                  Easy access to digital education that helps students improve
+                  their knowledge and skills. Online learning is flexible and
+                  simple.
+                </p>
+              </div>
+            </div>
+
+            <!-- 2nd Review -->
+            <div class="min-w-full md:min-w-[50%] p-2">
+              <div class="bg-gray-50 p-5 rounded-2xl">
+                <div class="flex justify-between">
+                  <div class="flex gap-3 items-center">
+                    <div
+                      class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-2xl"
+                    >
+                      👨🏻
+                    </div>
+                    <div>
+                      <h4 class="font-bold">Andrew Smith</h4>
+                      <small>Fort Mill, SC</small>
+                    </div>
+                  </div>
+                  <i
+                    class="fa-solid fa-quote-right text-orange-400 text-4xl"
+                  ></i>
+                </div>
+                <p class="mt-3 text-sm text-gray-600">
+                  Easy access to digital education that helps students improve
+                  their knowledge and skills. Easy online access makes learning
+                  simple.
+                </p>
+              </div>
+            </div>
+
+            <!-- 3rd Review -->
+            <div class="min-w-full md:min-w-[50%] p-2">
+              <div class="bg-gray-50 p-5 rounded-2xl">
+                <div class="flex justify-between">
+                  <div class="flex gap-3 items-center">
+                    <div
+                      class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-2xl"
+                    >
+                      👩🏻
+                    </div>
+                    <div>
+                      <h4 class="font-bold">Sara Lee</h4>
+                      <small>New York, NY</small>
+                    </div>
+                  </div>
+                  <i
+                    class="fa-solid fa-quote-right text-orange-400 text-4xl"
+                  ></i>
+                </div>
+                <p class="mt-3 text-sm text-gray-600">
+                  Best platform for learning. Teachers are very friendly and
+                  classes are very easy to understand.
+                </p>
+              </div>
+            </div>
+
+            <!-- 4th Review -->
+            <div class="min-w-full md:min-w-[50%] p-2">
+              <div class="bg-gray-50 p-5 rounded-2xl">
+                <div class="flex justify-between">
+                  <div class="flex gap-3 items-center">
+                    <div
+                      class="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center text-2xl"
+                    >
+                      👨🏻
+                    </div>
+                    <div>
+                      <h4 class="font-bold">John Doe</h4>
+                      <small>Chicago, IL</small>
+                    </div>
+                  </div>
+                  <i
+                    class="fa-solid fa-quote-right text-orange-400 text-4xl"
+                  ></i>
+                </div>
+                <p class="mt-3 text-sm text-gray-600">
+                  I improved my skills a lot. Very simple and useful for all
+                  students.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <script>
+        let index = 0;
+        let slider = document.getElementById("slider");
+
+        function nextSlide() {
+          // Total 4 review iruku, oru page la 2 kaatum, athaan 4-2 = 2 varaikum thaan poganum da
+          if (index < 2) {
+            index++;
+          } else {
+            index = 0; // Kadasiya vantha thirumba first ku varum da
+          }
+          updateSlider();
+        }
+
+        function prevSlide() {
+          if (index > 0) {
+            index--;
+          } else {
+            index = 2; // First la iruntha kadasi ku pogum da
+          }
+          updateSlider();
+        }
+
+        function updateSlider() {
+          // Mobile la 100% nagarum, Desktop la 50% nagarum da
+          let move = window.innerWidth >= 768 ? index * 50 : index * 100;
+          slider.style.transform = "translateX(-" + move + "%)";
+        }
+      </script>
+
+      <!-- Newsletter -->
+      <section>
+        <div
+          class="bg-blue-500 rounded-2xl px-6 py-12 text-center text-white mt-10"
+        >
+          <h2 class="text-3xl font-bold">Subscribe Us To Newsletter</h2>
+
+          <p class="text-lg text-blue-100 mt-3">
+            Stay Updated with our educational news. We Promise not to <br />
+            spam mail update. Subscribe now
+          </p>
+
+          <div class="flex max-w-md mx-auto mt-6 bg-white rounded-full">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="flex-1 px-4 py-2 outline-none rounded-full text-sm text-gray-700"
+            />
+
+            <button
+              class="bg-yellow-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-full"
+            >
+              Submit
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="px-[8%] py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <h2 class="text-xl font-bold text-cyan-500">
+            Edu<span class="text-yellow-500">com</span>
+          </h2>
+
+          <p class="text-sm text-gray-500 leading-5 mt-4">
+            Solution for easy and flexible online learning. You can study
+            anywhere through this platform.
+          </p>
+
+          <div class="flex gap-4 mt-5 text-gray-400 text-xl">
+            <span>f</span>
+            <span>𝕏</span>
+            <span>in</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">Programs</h3>
+
+          <div class="space-y-3 text-sm text-gray-500">
+            <p>Learning Modules</p>
+            <p>Partnership</p>
+            <p>Events</p>
+            <p>Watch Demo</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">About</h3>
+
+          <div class="space-y-3 text-sm text-gray-500">
+            <p>Our Company</p>
+            <p>Career</p>
+            <p>Position Relations</p>
+            <p>Social Impact</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold">Resources</h3>
+
+          <div class="space-y-3 text-sm text-gray-500">
+            <p>Contact</p>
+            <p>Give Feedback</p>
+            <p>System Status</p>
+            <p>Privacy Policy</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
